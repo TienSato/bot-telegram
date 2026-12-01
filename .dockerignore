@@ -1,0 +1,8 @@
+target
+.git
+.env
+*.dump
+*.log
+docs
+tests
+.DS_Store

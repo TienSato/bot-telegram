@@ -1,0 +1,248 @@
+[
+  {
+    "name": "numeric",
+    "subject": "",
+    "body": "Your code is 123456",
+    "expected": "123456"
+  },
+  {
+    "name": "leading_zero",
+    "subject": "",
+    "body": "Your code is 001234",
+    "expected": "001234"
+  },
+  {
+    "name": "brand_g",
+    "subject": "",
+    "body": "Your code is G-123456",
+    "expected": "123456"
+  },
+  {
+    "name": "brand_fb",
+    "subject": "",
+    "body": "Your code is FB-391024",
+    "expected": "391024"
+  },
+  {
+    "name": "split_hyphen",
+    "subject": "Security code",
+    "body": "883-574",
+    "expected": "883-574"
+  },
+  {
+    "name": "split_space",
+    "subject": "Security code",
+    "body": "883 574",
+    "expected": "883 574"
+  },
+  {
+    "name": "mixed",
+    "subject": "",
+    "body": "Your code is 8F2A1K",
+    "expected": "8F2A1K"
+  },
+  {
+    "name": "alpha",
+    "subject": "",
+    "body": "Your code is XKJHD",
+    "expected": "XKJHD"
+  },
+  {
+    "name": "mixed_lower",
+    "subject": "",
+    "body": "Your code is a1B2c3",
+    "expected": "a1B2c3"
+  },
+  {
+    "name": "reverse",
+    "subject": "",
+    "body": "123456 is your verification code",
+    "expected": "123456"
+  },
+  {
+    "name": "reverse_vi",
+    "subject": "",
+    "body": "654321 la ma xac nhan",
+    "expected": "654321"
+  },
+  {
+    "name": "vi_confirm",
+    "subject": "",
+    "body": "Ma xac nhan: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "vi_security",
+    "subject": "",
+    "body": "Ma bao mat: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "vi_enter",
+    "subject": "",
+    "body": "Nhap ma: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "one_time",
+    "subject": "",
+    "body": "One-time passcode: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "access",
+    "subject": "",
+    "body": "Access code: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "pin",
+    "subject": "",
+    "body": "PIN code: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "login",
+    "subject": "",
+    "body": "Login code: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "two_factor",
+    "subject": "",
+    "body": "Two-factor code: 654321",
+    "expected": "654321"
+  },
+  {
+    "name": "year2026",
+    "subject": "Code",
+    "body": "2026",
+    "expected": null
+  },
+  {
+    "name": "year2099",
+    "subject": "Code",
+    "body": "2099",
+    "expected": null
+  },
+  {
+    "name": "repeated_digits",
+    "subject": "Code",
+    "body": "111111",
+    "expected": null
+  },
+  {
+    "name": "repeated_alpha",
+    "subject": "Code",
+    "body": "AAAAAA",
+    "expected": null
+  },
+  {
+    "name": "date",
+    "subject": "Code",
+    "body": "12/31",
+    "expected": null
+  },
+  {
+    "name": "commonword",
+    "subject": "Code",
+    "body": "PLEASE",
+    "expected": null
+  },
+  {
+    "name": "commontrue",
+    "subject": "Code",
+    "body": "TRUE",
+    "expected": null
+  },
+  {
+    "name": "commonheight",
+    "subject": "Code",
+    "body": "HEIGHT",
+    "expected": null
+  },
+  {
+    "name": "newsletter",
+    "subject": "Newsletter verification",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "subscription",
+    "subject": "Subscription code",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "marketing",
+    "subject": "Marketing confirmation",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "invoice",
+    "subject": "Invoice code",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "bill",
+    "subject": "Bill confirmation",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "payment",
+    "subject": "Payment confirmation",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "purchase",
+    "subject": "Purchase code",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "delivery",
+    "subject": "Delivery code",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "shipment",
+    "subject": "Shipment code",
+    "body": "Your code is 123456",
+    "expected": null
+  },
+  {
+    "name": "order",
+    "subject": "Order #123456",
+    "body": "Your code is 654321",
+    "expected": null
+  },
+  {
+    "name": "no_context",
+    "subject": "Hello",
+    "body": "Account number: 123456",
+    "expected": null
+  },
+  {
+    "name": "empty",
+    "subject": "",
+    "body": "",
+    "expected": null
+  },
+  {
+    "name": "html",
+    "subject": "",
+    "body": "<p>Your code is <b>123456</b></p>",
+    "expected": "123456"
+  },
+  {
+    "name": "long_context",
+    "subject": "",
+    "body": "Your code is xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 123456",
+    "expected": null
+  }
+]

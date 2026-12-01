@@ -1,34 +1,6 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.egg-info/
-dist/
-build/
-venv/
-.venv/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Lint / test cache
-.mypy_cache/
-.pytest_cache/
-.ruff_cache/
-
-# Environment & secrets
+/target/
 .env
-deploy.conf
-
-# Data
-data/
-
-# Django
-staticfiles/
-
-# OS
+*.dump
+*.sql.gz
+*.log
 .DS_Store
-Thumbs.db
